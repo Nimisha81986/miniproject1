@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <header>
+        <h1>🏠 Smart Home Dashboard</h1>
+        <p>Control and Monitor Your Home</p>
+    </header>
+
+    <div class="stats">
+        <div class="card">
+            <h3>🌡 Temperature</h3>
+            <p id="temp">24°C</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Humidity</h3>
+            <p id="humidity">55%</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Security</h3>
+            <p id="security">Secure</p>
+        </div>
+    </div>
+
+    <h2>Devices</h2>
+
+    <div class="devices">
+
+        <div class="device-card">
+            <h3>💡 Living Room Light</h3>
+            <button onclick="toggleDevice(this)">ON</button>
+        </div>
+
+        <div class="device-card">
+            <h3>❄ Air Conditioner</h3>
+            <button onclick="toggleDevice(this)">OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h3>🚪 Smart Door Lock</h3>
+            <button onclick="toggleLock(this)">LOCKED</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
